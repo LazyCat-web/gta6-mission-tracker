@@ -2831,20 +2831,6 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
     },
     {
-      "id": "sf-added-215",
-      "name_en": "That's Where the Money Is…",
-      "name_zh": "錢就藏在那裡……",
-      "chapter": "Tits, Ass, Drug Money",
-      "chapter_zh": "美色、慾望與毒品錢",
-      "character": "Yasmani",
-      "type": "Strangers & Freaks",
-      "order": 215,
-      "status": "待核實",
-      "content_zh": "依 Yasmani 提供的線索跟蹤保全車，找出可能藏有大量現金的銀行金庫。",
-      "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
-      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
-    },
-    {
       "id": "sf-added-216",
       "name_en": "Quit Your Job, Sell Your House",
       "name_zh": "辭掉工作、賣掉房子",
