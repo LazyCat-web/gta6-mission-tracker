@@ -1442,14 +1442,14 @@ window.GTA6_DATA={
       "id": "optional-13",
       "name_en": "That's Where the Money Is",
       "name_zh": "錢就藏在那裡",
-      "chapter": "依解鎖進度",
-      "character": "",
-      "type": "額外故事任務",
+      "chapter": "Tits, Ass, Drug Money",
+      "character": "Yasmani",
+      "type": "Strangers & Freaks",
       "status": "待核實",
-      "chapter_zh": "依解鎖進度",
-      "content_zh": "已與公開任務清單比對名稱；來源未提供足以確認逐步流程的內容，暫不補寫推測攻略。",
-      "verification": "名稱已對照來源；詳細內容待核實",
-      "source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
+      "chapter_zh": "美色、慾望與毒品錢",
+      "content_zh": "依 Yasmani 提供的線索跟蹤保全車，找出可能藏有大量現金的銀行金庫。",
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
     },
     {
       "id": "activity-01",
@@ -2799,20 +2799,6 @@ window.GTA6_DATA={
       "order": 211,
       "status": "待核實",
       "content_zh": "協助 Kirk 在 Pelican Valley 的沼澤區搜尋刻在樹上的雕像，藉此追查 Mr. Mangrove 的藏身處。",
-      "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
-      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
-    },
-    {
-      "id": "sf-added-212",
-      "name_en": "Help Kirk Find Mr. Mangrove",
-      "name_zh": "協助 Kirk 尋找 Mr. Mangrove",
-      "chapter": "Just Like Paradise",
-      "chapter_zh": "恍若天堂",
-      "character": "Kirk",
-      "type": "Strangers & Freaks",
-      "order": 212,
-      "status": "待核實",
-      "content_zh": "前往 Cottonmouth Lake 附近，協助 Kirk 展開下一次尋找 Mr. Mangrove 的夜間行動。夜間限定。",
       "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
     },
