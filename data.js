@@ -2588,7 +2588,7 @@ window.GTA6_DATA={
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "在 Ocean Beach 參加特技演出活動，認識並協助特技團隊 Papa Audacity。",
       "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "待核實"
+      "giver": "Papa Audacity"
     },
     {
       "id": "verified-sf-194",
