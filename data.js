@@ -1445,11 +1445,12 @@ window.GTA6_DATA={
       "chapter": "Tits, Ass, Drug Money",
       "character": "Yasmani",
       "type": "Strangers & Freaks",
-      "status": "待核實",
+      "status": "摘要已核對",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Yasmani 提供的線索跟蹤保全車，找出可能藏有大量現金的銀行金庫。",
       "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+      "giver": "Yasmani"
     },
     {
       "id": "activity-01",
@@ -1633,12 +1634,13 @@ window.GTA6_DATA={
       "chapter": "Paradise Lost",
       "character": "Billy",
       "type": "Strangers & Freaks",
-      "status": "已交叉核對",
+      "status": "摘要已核對",
       "notes": "Billy side strand",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "前往 Thrillbilly Mud Club 參加越野泥地競賽，爭取獎金。",
-      "verification": "任務名稱與時限／內容已對照 PowerPyx"
+      "verification": "任務名稱與時限／內容已對照 PowerPyx",
+      "giver": "Billy"
     },
     {
       "id": "optional-21",
@@ -1647,12 +1649,13 @@ window.GTA6_DATA={
       "chapter": "Paradise Lost",
       "character": "Billy",
       "type": "Strangers & Freaks",
-      "status": "已交叉核對",
+      "status": "摘要已核對",
       "notes": "Billy side strand",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "加入 Billy 的團隊，參與以越野車為主的搶案。",
-      "verification": "任務名稱與時限／內容已對照 PowerPyx"
+      "verification": "任務名稱與時限／內容已對照 PowerPyx",
+      "giver": "Billy"
     },
     {
       "id": "optional-22",
@@ -1675,12 +1678,13 @@ window.GTA6_DATA={
       "chapter": "Tits, Ass, Drug Money",
       "character": "Yago",
       "type": "Strangers & Freaks",
-      "status": "已交叉核對",
+      "status": "摘要已核對",
       "notes": "Time-sensitive; missable",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "接受 Yago 的挑戰進行競速；此任務具時限，可能錯過。",
-      "verification": "任務名稱與時限／內容已對照 PowerPyx"
+      "verification": "任務名稱與時限／內容已對照 PowerPyx",
+      "giver": "Yago"
     },
     {
       "id": "optional-24",
@@ -1986,12 +1990,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 157,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "恍若天堂",
       "content_zh": "Kenton 需要潛水員前往 Leonida 外海的沉船地點，打撈他追蹤到的寶藏。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Kenton Rees"
     },
     {
       "id": "verified-sf-157",
@@ -2001,12 +2006,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 158,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "恍若天堂",
       "content_zh": "依照 Kenton 的聯絡或提示，回到他的店面報到，接續沉船與紀念章相關委託。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Kenton Rees"
     },
     {
       "id": "verified-sf-158",
@@ -2016,12 +2022,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 159,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "Kenton 發現更多紀念章線索，請 Jason 前往 Key Lento 的店面協助處理海上糾紛。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Kenton Rees"
     },
     {
       "id": "verified-sf-159",
@@ -2031,12 +2038,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 160,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "恍若天堂",
       "content_zh": "依 Kirk 張貼的傳單調查臭鼬猿傳聞；此任務需在夜間進行。（夜間限定）",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Kirk"
     },
     {
       "id": "verified-sf-160",
@@ -2046,12 +2054,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 161,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "恍若天堂",
       "content_zh": "夜間協助 Kirk 在 Cottonmouth Lake 一帶尋找 Mr. Mangrove，完成臭鼬猿調查系列。（夜間限定）",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Kirk"
     },
     {
       "id": "verified-sf-161",
@@ -2061,12 +2070,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 162,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "看到農場徵求飛行員的傳單後，前往 McKittrick Farm 找 Kyle，開啟他的支線。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Kyle McKittrick"
     },
     {
       "id": "verified-sf-162",
@@ -2076,12 +2086,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 163,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "Kyle 需要製作新型作物噴劑的化學品，前往倉庫替他取回。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Kyle McKittrick"
     },
     {
       "id": "verified-sf-163",
@@ -2091,12 +2102,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 164,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "依 Kyle 的要求回去查看他的近況。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Kyle McKittrick"
     },
     {
       "id": "verified-sf-164",
@@ -2106,12 +2118,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 165,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "調查 Port Gellhorn 的遊客失蹤事件，線索指向鎮上的一座廢棄倉庫。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Alvan West"
     },
     {
       "id": "verified-sf-165",
@@ -2121,12 +2134,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 166,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "依 Alvan 的最後一項通報，回到 Port Gellhorn 的獎盃室與他碰面。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Alvan West"
     },
     {
       "id": "verified-sf-166",
@@ -2136,12 +2150,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 167,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "依 Moses 提供的清單，逐輛偷取六台指定車輛並送到 Port Gellhorn 的車店。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Moses"
     },
     {
       "id": "verified-sf-167",
@@ -2151,12 +2166,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 168,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "完成 Moses 的車輛委託後，前往他的車店領取答謝禮物。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Moses"
     },
     {
       "id": "verified-sf-168",
@@ -2166,12 +2182,13 @@ window.GTA6_DATA={
       "character": "Jason",
       "type": "Strangers & Freaks",
       "order": 169,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "與 Jason 的老軍中朋友 Bret Vogel 會面，協助他在 Mount Kalaga 附近進行狩獵工作；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Bret Vogel"
     },
     {
       "id": "verified-sf-169",
@@ -2181,12 +2198,13 @@ window.GTA6_DATA={
       "character": "Jason",
       "type": "Strangers & Freaks",
       "order": 170,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "替 Bret 完成 15 項狩獵合約，依指定目標獵取符合品質要求的動物；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Bret Vogel"
     },
     {
       "id": "verified-sf-170",
@@ -2196,12 +2214,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 171,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "加入 Billy 與他的越野車團隊，執行另一項團隊工作。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Billy"
     },
     {
       "id": "verified-sf-171",
@@ -2211,12 +2230,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 172,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "協助 Billy 與 Wyman 從警方拖吊場取回指定的 Impaler 車輛。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Billy"
     },
     {
       "id": "verified-sf-172",
@@ -2226,12 +2246,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 173,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "加入 Billy 團隊執行他們規模最大的一次行動。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Billy"
     },
     {
       "id": "verified-sf-173",
@@ -2241,12 +2262,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 174,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "在 Salton 加入 Hit 'n' Run VC 街頭賽車手的比賽。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Yago"
     },
     {
       "id": "verified-sf-174",
@@ -2256,12 +2278,13 @@ window.GTA6_DATA={
       "character": "Jason",
       "type": "Strangers & Freaks",
       "order": 175,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "由 Jason 指導 Yago，協助他熟悉街頭賽車；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Yago"
     },
     {
       "id": "verified-sf-175",
@@ -2271,12 +2294,13 @@ window.GTA6_DATA={
       "character": "Jason",
       "type": "Strangers & Freaks",
       "order": 176,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "Yago 需要支援時由 Jason 出面協助；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Yago"
     },
     {
       "id": "verified-sf-176",
@@ -2286,12 +2310,13 @@ window.GTA6_DATA={
       "character": "Lucia",
       "type": "Strangers & Freaks",
       "order": 177,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Andy 的安排，協助 Cellerica 團隊運送產品；僅 Lucia 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Andy"
     },
     {
       "id": "verified-sf-177",
@@ -2301,12 +2326,13 @@ window.GTA6_DATA={
       "character": "Lucia",
       "type": "Strangers & Freaks",
       "order": 178,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "替 Lucia 支付加入 Cellerica 所需的入會費；僅 Lucia 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Andy"
     },
     {
       "id": "verified-sf-178",
@@ -2316,12 +2342,13 @@ window.GTA6_DATA={
       "character": "Lucia",
       "type": "Strangers & Freaks",
       "order": 179,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "前往 Cellerica 校園參加 Lucia 的入會儀式；僅 Lucia 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Andy"
     },
     {
       "id": "verified-sf-179",
@@ -2331,12 +2358,13 @@ window.GTA6_DATA={
       "character": "Lucia",
       "type": "Strangers & Freaks",
       "order": 180,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Cellerica 領導者要求，取回遭竊的廂型車；僅 Lucia 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Andy"
     },
     {
       "id": "verified-sf-180",
@@ -2346,12 +2374,13 @@ window.GTA6_DATA={
       "character": "Lucia",
       "type": "Strangers & Freaks",
       "order": 181,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "前往 Paper Boys 倉庫，替 Cecilia 處理現場問題；僅 Lucia 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Andy"
     },
     {
       "id": "verified-sf-181",
@@ -2361,12 +2390,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 182,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "替 Yasmani 執行珠寶竊盜委託，依線索尋找並取走指定珠寶。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Yasmani"
     },
     {
       "id": "verified-sf-182",
@@ -2376,12 +2406,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 183,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "使用拖吊車拆走指定 ATM，並取回機器內標記的鈔票。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Yasmani"
     },
     {
       "id": "verified-sf-183",
@@ -2391,12 +2422,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 184,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Yasmani 提供的線索，前往 Southside 與 Rockridge 的兩間貸款店取走現金。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Yasmani"
     },
     {
       "id": "verified-sf-184",
@@ -2406,12 +2438,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 185,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Yasmani 的銀行搶案線索執行委託；部分工作可能可略過。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Yasmani"
     },
     {
       "id": "verified-sf-185",
@@ -2421,12 +2454,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 186,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "跟蹤保全車抵達銀行，接著尾隨警衛並設法取得金庫內的財物。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Yasmani"
     },
     {
       "id": "verified-sf-186",
@@ -2436,12 +2470,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 187,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "替 Randy 尋找並偷取指定的 Coquette D10。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Randy"
     },
     {
       "id": "verified-sf-187",
@@ -2451,12 +2486,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 188,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "前往 Leaf Links 的豪宅，取得 Randy 指定、需要鑰匙才能偷走的 Declasse Mamba GT。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Randy"
     },
     {
       "id": "verified-sf-188",
@@ -2466,12 +2502,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 189,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "前往 Dalton Island 的 SPA，偷取 Randy 指定的稀有 Truffade Thrax。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Randy"
     },
     {
       "id": "verified-sf-189",
@@ -2481,12 +2518,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 190,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "Randy 準備將收集到的車輛運出國，協助他把車送往港口。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Randy"
     },
     {
       "id": "verified-sf-190",
@@ -2496,12 +2534,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 191,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "完成 Randy 的出口車輛清單後，前往 Balsero 領取他留下的答謝禮物。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Randy"
     },
     {
       "id": "verified-sf-191",
@@ -2511,12 +2550,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 192,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Tyrone 的要求，找出並關閉 Vice City 各處的 Kitty Litter 實驗室。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Tyrone"
     },
     {
       "id": "verified-sf-192",
@@ -2526,12 +2566,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 193,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Dunk 提供的線索，在 Kelly County 搜尋藏匿的毒品並交給他收購。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Dunk"
     },
     {
       "id": "verified-sf-193",
@@ -2541,12 +2582,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 194,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "在 Ocean Beach 參加特技演出活動，認識並協助特技團隊 Papa Audacity。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "待核實"
     },
     {
       "id": "verified-sf-194",
@@ -2556,12 +2598,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 195,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "參加 AudaCity 團隊的越野摩托車測試，證明自己的駕駛能力。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Papa Audacity"
     },
     {
       "id": "verified-sf-195",
@@ -2571,12 +2614,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 196,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "在 Vice City 完成一系列特技跳躍，替 AudaCity 宣傳造勢。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Papa Audacity"
     },
     {
       "id": "verified-sf-196",
@@ -2586,12 +2630,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 197,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "前往 Sundown Airfield 與 Papa Audacity 會合，協助他籌備大型活動並擔任飛行員。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Papa Audacity"
     },
     {
       "id": "verified-sf-197",
@@ -2601,12 +2646,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 198,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "前往 Neo Paloma Apartments 參加 AudaCity 與 DacityCoin 的發表派對。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Papa Audacity"
     },
     {
       "id": "verified-sf-198",
@@ -2616,12 +2662,13 @@ window.GTA6_DATA={
       "character": "Jason",
       "type": "Strangers & Freaks",
       "order": 199,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "協助 Pilot Pete 取回飛機並完成空投任務；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Pilot Pete"
     },
     {
       "id": "verified-sf-199",
@@ -2631,12 +2678,13 @@ window.GTA6_DATA={
       "character": "Jason",
       "type": "Strangers & Freaks",
       "order": 200,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "從 Wild Hog Airfield 出發，替 Pilot Pete 執行另一輪空投；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Pilot Pete"
     },
     {
       "id": "verified-sf-200",
@@ -2646,12 +2694,13 @@ window.GTA6_DATA={
       "character": "Jason",
       "type": "Strangers & Freaks",
       "order": 201,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "從 Mariana County 的 Southpoint Airfield 出發，替 Pilot Pete 執行空投配送；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Pilot Pete"
     },
     {
       "id": "verified-sf-201",
@@ -2661,12 +2710,13 @@ window.GTA6_DATA={
       "character": "Jason",
       "type": "Strangers & Freaks",
       "order": 202,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "從 Kelly County 出發，替 Pilot Pete 執行新一輪空投配送；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Pilot Pete"
     },
     {
       "id": "verified-sf-202",
@@ -2676,12 +2726,13 @@ window.GTA6_DATA={
       "character": "Jason",
       "type": "Strangers & Freaks",
       "order": 203,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "從 Leonard County 出發，完成 Pilot Pete 最後一輪包裹配送；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Pilot Pete"
     },
     {
       "id": "verified-sf-203",
@@ -2691,12 +2742,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 204,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "收到 No Flushers 運動的簡訊後，前往 Tequesta 的 Frank's Waffles 與 Dr. Merle 會面。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Dr. Merle"
     },
     {
       "id": "verified-sf-204",
@@ -2706,12 +2758,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 205,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "回到 Freddie 的避難所，挑戰他升級後的防禦設施。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Freddie"
     },
     {
       "id": "verified-sf-205",
@@ -2721,12 +2774,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 206,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "協助 Dodos Rising 從 VCIA 附近的猴子實驗室救出黑猩猩。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Noah"
     },
     {
       "id": "verified-sf-206",
@@ -2736,12 +2790,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 207,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "協助 Dodos Rising 從 Vice City Oceanarium 解救一頭虎鯨。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Rosebud"
     },
     {
       "id": "verified-sf-207",
@@ -2751,12 +2806,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 208,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "協助 Dodos Rising 關閉 Watson Bay 的水力壓裂場。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Tyler"
     },
     {
       "id": "verified-sf-208",
@@ -2766,12 +2822,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 209,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "依 Dodos Rising 聯絡人的要求，前往動物園取得特殊的蛋。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Yvonne"
     },
     {
       "id": "verified-sf-209",
@@ -2781,12 +2838,13 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 210,
-      "status": "待核實",
+      "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "依靈媒 Scarlet 的要求再次回去接受靈氣解讀。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase"
+      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "giver": "Scarlet"
     },
     {
       "id": "sf-added-211",
@@ -2794,13 +2852,14 @@ window.GTA6_DATA={
       "name_zh": "搜尋樹木雕像",
       "chapter": "Just Like Paradise",
       "chapter_zh": "恍若天堂",
-      "character": "Kirk",
+      "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 211,
-      "status": "待核實",
+      "status": "摘要已核對",
       "content_zh": "協助 Kirk 在 Pelican Valley 的沼澤區搜尋刻在樹上的雕像，藉此追查 Mr. Mangrove 的藏身處。",
       "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
-      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+      "giver": "Kirk"
     },
     {
       "id": "sf-added-213",
@@ -2808,13 +2867,14 @@ window.GTA6_DATA={
       "name_zh": "替 Wyman 尋找車輛",
       "chapter": "Paradise Lost",
       "chapter_zh": "失樂園",
-      "character": "Wyman",
+      "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 213,
-      "status": "待核實",
+      "status": "摘要已核對",
       "content_zh": "尋找散落在 Leonida 各處的老車殘骸，交給 Wyman 修復收藏；Ultimate Edition 專屬內容。",
       "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
-      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+      "giver": "Wyman"
     },
     {
       "id": "sf-added-214",
@@ -2822,13 +2882,14 @@ window.GTA6_DATA={
       "name_zh": "偷走黃金 Blammer",
       "chapter": "Tits, Ass, Drug Money",
       "chapter_zh": "美色、慾望與毒品錢",
-      "character": "Yasmani",
+      "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 214,
-      "status": "待核實",
+      "status": "摘要已核對",
       "content_zh": "依 Yasmani 的線索，在 Rockridge 一帶尋找並偷走指定的黃金項鍊。",
       "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
-      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+      "giver": "Yasmani"
     },
     {
       "id": "sf-added-216",
@@ -2836,13 +2897,14 @@ window.GTA6_DATA={
       "name_zh": "辭掉工作、賣掉房子",
       "chapter": "Tits, Ass, Drug Money",
       "chapter_zh": "美色、慾望與毒品錢",
-      "character": "Papa Audacity",
+      "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 216,
-      "status": "待核實",
+      "status": "摘要已核對",
       "content_zh": "Papa Audacity 需要額外人手完成特技企劃，這次要求 Jason 與 Lucia 一同協助。",
       "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
-      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+      "giver": "Papa Audacity"
     },
     {
       "id": "sf-added-217",
@@ -2850,13 +2912,14 @@ window.GTA6_DATA={
       "name_zh": "收取 Tyrone 的禮物",
       "chapter": "Tits, Ass, Drug Money",
       "chapter_zh": "美色、慾望與毒品錢",
-      "character": "Tyrone",
+      "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 217,
-      "status": "待核實",
+      "status": "摘要已核對",
       "content_zh": "清除 Kitty Litter 實驗室行動完成後，前往 Tyrone 的住處領取答謝禮物。",
       "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
-      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+      "giver": "Tyrone"
     },
     {
       "id": "sf-added-218",
@@ -2864,13 +2927,14 @@ window.GTA6_DATA={
       "name_zh": "Tyrone 的搶劫線索",
       "chapter": "Tits, Ass, Drug Money",
       "chapter_zh": "美色、慾望與毒品錢",
-      "character": "Tyrone",
+      "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 218,
-      "status": "待核實",
+      "status": "摘要已核對",
       "content_zh": "依 Tyrone 提供的線索，在 Little Cuba 搜尋酸液、在 Ocala Court Apartments 搜尋搖頭丸等毒品藏匿處。",
       "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
-      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+      "giver": "Tyrone"
     }
   ],
   "chapters_zh": {
