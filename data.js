@@ -2935,6 +2935,20 @@ window.GTA6_DATA={
       "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "giver": "Tyrone"
+    },
+    {
+      "id": "optional-221",
+      "name_en": "Pick up Groceries & Drop Off Groceries",
+      "name_zh": "採買並送回雜貨",
+      "chapter": "Just Like Paradise",
+      "character": "Jason",
+      "type": "可錯過活動",
+      "order": 221,
+      "status": "已確認",
+      "chapter_zh": "恍若天堂",
+      "content_zh": "限時可錯過的早期可選任務：採買雜貨後送回指定地點。",
+      "verification": "PowerPyx 明確列為 Chapter 1 可錯過 Optional 任務",
+      "source_url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
     }
   ],
   "chapters_zh": {
