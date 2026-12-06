@@ -1448,9 +1448,24 @@ window.GTA6_DATA={
       "status": "摘要已核對",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Yasmani 提供的線索跟蹤保全車，找出可能藏有大量現金的銀行金庫。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-      "giver": "Yasmani"
+      "giver": "Yasmani",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Yasmani",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Yasmani 提供的線索跟蹤保全車，找出可能藏有大量現金的銀行金庫。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "activity-01",
@@ -1639,8 +1654,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "前往 Thrillbilly Mud Club 參加越野泥地競賽，爭取獎金。",
-      "verification": "任務名稱與時限／內容已對照 PowerPyx",
-      "giver": "Billy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Billy",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Billy",
+      "unlock_condition": "首次可開始章節：失樂園。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "前往 Thrillbilly Mud Club 參加越野泥地競賽，爭取獎金。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "optional-21",
@@ -1654,8 +1684,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "加入 Billy 的團隊，參與以越野車為主的搶案。",
-      "verification": "任務名稱與時限／內容已對照 PowerPyx",
-      "giver": "Billy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Billy",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Billy",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "加入 Billy 的團隊，參與以越野車為主的搶案。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "optional-22",
@@ -1683,8 +1728,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "接受 Yago 的挑戰進行競速；此任務具時限，可能錯過。",
-      "verification": "任務名稱與時限／內容已對照 PowerPyx",
-      "giver": "Yago"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Yago",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Yago",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": true,
+      "missable_note": "限時任務，可能錯過；建議出現後優先完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "接受 Yago 的挑戰進行競速；此任務具時限，可能錯過。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "optional-24",
@@ -1995,8 +2055,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "恍若天堂",
       "content_zh": "Kenton 需要潛水員前往 Leonida 外海的沉船地點，打撈他追蹤到的寶藏。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Kenton Rees"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Kenton Rees",
+      "chapter_first_available": "恍若天堂",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：恍若天堂。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "依 Kenton 的沉船線索前往 Leonida 外海潛水點。",
+      "location_hint": "Leonida 外海沉船潛水點",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "Kenton 需要潛水員前往 Leonida 外海的沉船地點，打撈他追蹤到的寶藏。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-157",
@@ -2011,8 +2086,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "恍若天堂",
       "content_zh": "依照 Kenton 的聯絡或提示，回到他的店面報到，接續沉船與紀念章相關委託。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Kenton Rees"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Kenton Rees",
+      "chapter_first_available": "恍若天堂",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依照 Kenton 的聯絡或提示，回到他的店面報到，接續沉船與紀念章相關委託。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-158",
@@ -2027,8 +2117,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "Kenton 發現更多紀念章線索，請 Jason 前往 Key Lento 的店面協助處理海上糾紛。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Kenton Rees"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Kenton Rees",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Key Lento 的 Kenton 店面",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "Kenton 發現更多紀念章線索，請 Jason 前往 Key Lento 的店面協助處理海上糾紛。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-159",
@@ -2043,13 +2148,28 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "恍若天堂",
       "content_zh": "依 Kirk 張貼的傳單調查臭鼬猿傳聞；此任務需在夜間進行。（夜間限定）",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Kirk"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Kirk",
+      "chapter_first_available": "恍若天堂",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：恍若天堂。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "查看 Kirk 張貼的臭鼬猿傳單後接取。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "夜間限定",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "依 Kirk 張貼的傳單調查臭鼬猿傳聞；此任務需在夜間進行。（夜間限定）"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-160",
-      "name_en": "Advanced Skunk Apeonomics",
-      "name_zh": "進階臭鼬猿學",
+      "name_en": "Help Kirk Find Mr. Mangrove",
+      "name_zh": "協助 Kirk 尋找 Mr. Mangrove",
       "chapter": "Just Like Paradise",
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
@@ -2059,8 +2179,24 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "恍若天堂",
       "content_zh": "夜間協助 Kirk 在 Cottonmouth Lake 一帶尋找 Mr. Mangrove，完成臭鼬猿調查系列。（夜間限定）",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Kirk"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Kirk",
+      "display_alias_en": "Advanced Skunk Apeonomics",
+      "chapter_first_available": "恍若天堂",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Cottonmouth Lake 附近",
+      "time_restriction": "夜間限定",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "夜間協助 Kirk 在 Cottonmouth Lake 一帶尋找 Mr. Mangrove，完成臭鼬猿調查系列。（夜間限定）"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-161",
@@ -2075,8 +2211,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "看到農場徵求飛行員的傳單後，前往 McKittrick Farm 找 Kyle，開啟他的支線。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Kyle McKittrick"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Kyle McKittrick",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：失樂園。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "閱讀農場徵求飛行員的傳單，前往 McKittrick Farm 找 Kyle。",
+      "location_hint": "McKittrick Farm",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "看到農場徵求飛行員的傳單後，前往 McKittrick Farm 找 Kyle，開啟他的支線。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-162",
@@ -2091,8 +2242,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "Kyle 需要製作新型作物噴劑的化學品，前往倉庫替他取回。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Kyle McKittrick"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Kyle McKittrick",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "Kyle 需要製作新型作物噴劑的化學品，前往倉庫替他取回。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-163",
@@ -2107,8 +2273,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "依 Kyle 的要求回去查看他的近況。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Kyle McKittrick"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Kyle McKittrick",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "McKittrick Farm／Kyle 所在地",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "依 Kyle 的要求回去查看他的近況。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-164",
@@ -2123,8 +2304,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "調查 Port Gellhorn 的遊客失蹤事件，線索指向鎮上的一座廢棄倉庫。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Alvan West"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Alvan West",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：失樂園。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Port Gellhorn 廢棄倉庫",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "調查 Port Gellhorn 的遊客失蹤事件，線索指向鎮上的一座廢棄倉庫。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-165",
@@ -2139,8 +2335,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "依 Alvan 的最後一項通報，回到 Port Gellhorn 的獎盃室與他碰面。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Alvan West"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Alvan West",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Port Gellhorn 獎盃室",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "依 Alvan 的最後一項通報，回到 Port Gellhorn 的獎盃室與他碰面。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-166",
@@ -2155,8 +2366,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "依 Moses 提供的清單，逐輛偷取六台指定車輛並送到 Port Gellhorn 的車店。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Moses"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Moses",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：失樂園。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Port Gellhorn 的 Moses 車店（交車點）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Moses 提供的清單，逐輛偷取六台指定車輛並送到 Port Gellhorn 的車店。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-167",
@@ -2171,8 +2397,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "完成 Moses 的車輛委託後，前往他的車店領取答謝禮物。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Moses"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Moses",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Port Gellhorn 的 Moses 車店",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "完成 Moses 的車輛委託後，前往他的車店領取答謝禮物。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-168",
@@ -2187,8 +2428,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "與 Jason 的老軍中朋友 Bret Vogel 會面，協助他在 Mount Kalaga 附近進行狩獵工作；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Bret Vogel"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Bret Vogel",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason",
+      "unlock_condition": "首次可開始章節：失樂園。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "以 Jason 前往 Mount Kalaga 附近與 Bret Vogel 會面。",
+      "location_hint": "Mount Kalaga 附近",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "與 Jason 的老軍中朋友 Bret Vogel 會面，協助他在 Mount Kalaga 附近進行狩獵工作；僅 Jason 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-169",
@@ -2203,8 +2459,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "替 Bret 完成 15 項狩獵合約，依指定目標獵取符合品質要求的動物；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Bret Vogel"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Bret Vogel",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "替 Bret 完成 15 項狩獵合約，依指定目標獵取符合品質要求的動物；僅 Jason 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-170",
@@ -2219,8 +2490,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "加入 Billy 與他的越野車團隊，執行另一項團隊工作。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Billy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Billy",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "加入 Billy 與他的越野車團隊，執行另一項團隊工作。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-171",
@@ -2235,8 +2521,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "協助 Billy 與 Wyman 從警方拖吊場取回指定的 Impaler 車輛。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Billy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Billy",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "協助 Billy 與 Wyman 從警方拖吊場取回指定的 Impaler 車輛。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-172",
@@ -2251,8 +2552,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "加入 Billy 團隊執行他們規模最大的一次行動。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Billy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Billy",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "加入 Billy 團隊執行他們規模最大的一次行動。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-173",
@@ -2267,8 +2583,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "在 Salton 加入 Hit 'n' Run VC 街頭賽車手的比賽。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Yago"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Yago",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：美色、慾望與毒品錢。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "前往 Salton 加入 Hit 'n' Run VC 街頭賽車手。",
+      "location_hint": "Salton",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "在 Salton 加入 Hit 'n' Run VC 街頭賽車手的比賽。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-174",
@@ -2283,8 +2614,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "由 Jason 指導 Yago，協助他熟悉街頭賽車；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Yago"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Yago",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "由 Jason 指導 Yago，協助他熟悉街頭賽車；僅 Jason 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-175",
@@ -2299,8 +2645,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "Yago 需要支援時由 Jason 出面協助；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Yago"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Yago",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "Yago 需要支援時由 Jason 出面協助；僅 Jason 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-176",
@@ -2315,8 +2676,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Andy 的安排，協助 Cellerica 團隊運送產品；僅 Lucia 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Andy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Andy",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Lucia",
+      "unlock_condition": "首次可開始章節：美色、慾望與毒品錢。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Cellerica 團隊配送路線",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Andy 的安排，協助 Cellerica 團隊運送產品；僅 Lucia 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-177",
@@ -2331,8 +2707,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "替 Lucia 支付加入 Cellerica 所需的入會費；僅 Lucia 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Andy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Andy",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "替 Lucia 支付加入 Cellerica 所需的入會費；僅 Lucia 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-178",
@@ -2347,8 +2738,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "前往 Cellerica 校園參加 Lucia 的入會儀式；僅 Lucia 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Andy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Andy",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "前往 Cellerica 校園參加 Lucia 的入會儀式；僅 Lucia 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-179",
@@ -2363,8 +2769,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Cellerica 領導者要求，取回遭竊的廂型車；僅 Lucia 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Andy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Andy",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Cellerica 團隊失竊廂型車位置（待補）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Cellerica 領導者要求，取回遭竊的廂型車；僅 Lucia 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-180",
@@ -2379,8 +2800,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "前往 Paper Boys 倉庫，替 Cecilia 處理現場問題；僅 Lucia 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Andy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Andy",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Paper Boys 倉庫",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "前往 Paper Boys 倉庫，替 Cecilia 處理現場問題；僅 Lucia 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-181",
@@ -2395,8 +2831,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "替 Yasmani 執行珠寶竊盜委託，依線索尋找並取走指定珠寶。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Yasmani"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Yasmani",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：美色、慾望與毒品錢。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "替 Yasmani 執行珠寶竊盜委託，依線索尋找並取走指定珠寶。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-182",
@@ -2411,8 +2862,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "使用拖吊車拆走指定 ATM，並取回機器內標記的鈔票。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Yasmani"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Yasmani",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Vice City（多個 ATM 地點）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "使用拖吊車拆走指定 ATM，並取回機器內標記的鈔票。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-183",
@@ -2427,8 +2893,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Yasmani 提供的線索，前往 Southside 與 Rockridge 的兩間貸款店取走現金。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Yasmani"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Yasmani",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Southside、Rockridge",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Yasmani 提供的線索，前往 Southside 與 Rockridge 的兩間貸款店取走現金。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-184",
@@ -2443,8 +2924,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Yasmani 的銀行搶案線索執行委託；部分工作可能可略過。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Yasmani"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Yasmani",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Yasmani 的銀行搶案線索執行委託；部分工作可能可略過。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-185",
@@ -2459,8 +2955,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "跟蹤保全車抵達銀行，接著尾隨警衛並設法取得金庫內的財物。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Yasmani"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Yasmani",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "銀行路線（需跟蹤保全車）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "跟蹤保全車抵達銀行，接著尾隨警衛並設法取得金庫內的財物。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-186",
@@ -2475,8 +2986,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "替 Randy 尋找並偷取指定的 Coquette D10。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Randy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Randy",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "依 Randy 的車輛清單尋找（精確位置待補）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "替 Randy 尋找並偷取指定的 Coquette D10。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-187",
@@ -2491,8 +3017,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "前往 Leaf Links 的豪宅，取得 Randy 指定、需要鑰匙才能偷走的 Declasse Mamba GT。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Randy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Randy",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Leaf Links 豪宅",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "前往 Leaf Links 的豪宅，取得 Randy 指定、需要鑰匙才能偷走的 Declasse Mamba GT。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-188",
@@ -2507,8 +3048,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "前往 Dalton Island 的 SPA，偷取 Randy 指定的稀有 Truffade Thrax。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Randy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Randy",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Dalton Island SPA",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "前往 Dalton Island 的 SPA，偷取 Randy 指定的稀有 Truffade Thrax。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-189",
@@ -2523,8 +3079,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "Randy 準備將收集到的車輛運出國，協助他把車送往港口。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Randy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Randy",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "港口（精確碼頭待確認）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "Randy 準備將收集到的車輛運出國，協助他把車送往港口。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-190",
@@ -2539,8 +3110,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "完成 Randy 的出口車輛清單後，前往 Balsero 領取他留下的答謝禮物。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Randy"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Randy",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Balsero",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "完成 Randy 的出口車輛清單後，前往 Balsero 領取他留下的答謝禮物。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-191",
@@ -2555,8 +3141,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Tyrone 的要求，找出並關閉 Vice City 各處的 Kitty Litter 實驗室。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Tyrone"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Tyrone",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Vice City 各處 Kitty Litter 實驗室",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Tyrone 的要求，找出並關閉 Vice City 各處的 Kitty Litter 實驗室。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-192",
@@ -2571,8 +3172,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Dunk 提供的線索，在 Kelly County 搜尋藏匿的毒品並交給他收購。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Dunk"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Dunk",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Kelly County 的毒品藏匿點",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Dunk 提供的線索，在 Kelly County 搜尋藏匿的毒品並交給他收購。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-193",
@@ -2587,8 +3203,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "在 Ocean Beach 參加特技演出活動，認識並協助特技團隊 Papa Audacity。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Papa Audacity"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Papa Audacity",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：罪惡城，寶貝。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "在 Ocean Beach 參加特技演出活動，認識並協助特技團隊 Papa Audacity。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-194",
@@ -2603,8 +3234,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "參加 AudaCity 團隊的越野摩托車測試，證明自己的駕駛能力。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Papa Audacity"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Papa Audacity",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "AudaCity 團隊相關地點（精確位置待確認）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "參加 AudaCity 團隊的越野摩托車測試，證明自己的駕駛能力。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-195",
@@ -2619,8 +3265,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "在 Vice City 完成一系列特技跳躍，替 AudaCity 宣傳造勢。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Papa Audacity"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Papa Audacity",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Vice City 多個特技點",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "在 Vice City 完成一系列特技跳躍，替 AudaCity 宣傳造勢。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-196",
@@ -2635,8 +3296,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "前往 Sundown Airfield 與 Papa Audacity 會合，協助他籌備大型活動並擔任飛行員。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Papa Audacity"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Papa Audacity",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Sundown Airfield",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "前往 Sundown Airfield 與 Papa Audacity 會合，協助他籌備大型活動並擔任飛行員。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-197",
@@ -2651,8 +3327,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "前往 Neo Paloma Apartments 參加 AudaCity 與 DacityCoin 的發表派對。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Papa Audacity"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Papa Audacity",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Neo Paloma Apartments",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "前往 Neo Paloma Apartments 參加 AudaCity 與 DacityCoin 的發表派對。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-198",
@@ -2667,8 +3358,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "協助 Pilot Pete 取回飛機並完成空投任務；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Pilot Pete"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Pilot Pete",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "協助 Pilot Pete 取回飛機並完成空投任務；僅 Jason 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-199",
@@ -2683,8 +3389,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "從 Wild Hog Airfield 出發，替 Pilot Pete 執行另一輪空投；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Pilot Pete"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Pilot Pete",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "從 Wild Hog Airfield 出發，替 Pilot Pete 執行另一輪空投；僅 Jason 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-200",
@@ -2699,8 +3420,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "從 Mariana County 的 Southpoint Airfield 出發，替 Pilot Pete 執行空投配送；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Pilot Pete"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Pilot Pete",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "從 Mariana County 的 Southpoint Airfield 出發，替 Pilot Pete 執行空投配送；僅 Jason 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-201",
@@ -2715,8 +3451,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "從 Kelly County 出發，替 Pilot Pete 執行新一輪空投配送；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Pilot Pete"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Pilot Pete",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "從 Kelly County 出發，替 Pilot Pete 執行新一輪空投配送；僅 Jason 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-202",
@@ -2731,8 +3482,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "從 Leonard County 出發，完成 Pilot Pete 最後一輪包裹配送；僅 Jason 可執行。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Pilot Pete"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Pilot Pete",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "從 Leonard County 出發，完成 Pilot Pete 最後一輪包裹配送；僅 Jason 可執行。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-203",
@@ -2747,8 +3513,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "收到 No Flushers 運動的簡訊後，前往 Tequesta 的 Frank's Waffles 與 Dr. Merle 會面。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Dr. Merle"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Dr. Merle",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：罪惡城，寶貝。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "收到 No Flushers 運動的簡訊後，前往 Frank's Waffles 與 Dr. Merle 會面。",
+      "location_hint": "Frank's Waffles，Tequesta",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "收到 No Flushers 運動的簡訊後，前往 Tequesta 的 Frank's Waffles 與 Dr. Merle 會面。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-204",
@@ -2763,8 +3544,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "回到 Freddie 的避難所，挑戰他升級後的防禦設施。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Freddie"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Freddie",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：罪惡城，寶貝。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "返回 Freddie 的地堡，接受升級防禦設施挑戰。",
+      "location_hint": "Freddie 的避難所／地堡",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "回到 Freddie 的避難所，挑戰他升級後的防禦設施。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-205",
@@ -2779,8 +3575,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "協助 Dodos Rising 從 VCIA 附近的猴子實驗室救出黑猩猩。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Noah"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Noah",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：罪惡城，寶貝。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "VCIA 附近的猴子實驗室",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "協助 Dodos Rising 從 VCIA 附近的猴子實驗室救出黑猩猩。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-206",
@@ -2795,8 +3606,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "協助 Dodos Rising 從 Vice City Oceanarium 解救一頭虎鯨。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Rosebud"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Rosebud",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：罪惡城，寶貝。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Vice City Oceanarium",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "協助 Dodos Rising 從 Vice City Oceanarium 解救一頭虎鯨。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-207",
@@ -2811,8 +3637,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "協助 Dodos Rising 關閉 Watson Bay 的水力壓裂場。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Tyler"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Tyler",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：罪惡城，寶貝。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Watson Bay 的水力壓裂場",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "協助 Dodos Rising 關閉 Watson Bay 的水力壓裂場。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-208",
@@ -2827,8 +3668,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "依 Dodos Rising 聯絡人的要求，前往動物園取得特殊的蛋。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Yvonne"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Yvonne",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：罪惡城，寶貝。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "動物園（精確位置待確認）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Dodos Rising 聯絡人的要求，前往動物園取得特殊的蛋。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "verified-sf-209",
@@ -2843,8 +3699,23 @@ window.GTA6_DATA={
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "依靈媒 Scarlet 的要求再次回去接受靈氣解讀。",
-      "verification": "任務名稱與任務摘要已對照 PowerPyx／GTABase",
-      "giver": "Scarlet"
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "giver": "Scarlet",
+      "chapter_first_available": "罪惡城，寶貝",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：罪惡城，寶貝。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依靈媒 Scarlet 的要求再次回去接受靈氣解讀。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "sf-added-211",
@@ -2857,9 +3728,24 @@ window.GTA6_DATA={
       "order": 211,
       "status": "摘要已核對",
       "content_zh": "協助 Kirk 在 Pelican Valley 的沼澤區搜尋刻在樹上的雕像，藉此追查 Mr. Mangrove 的藏身處。",
-      "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-      "giver": "Kirk"
+      "giver": "Kirk",
+      "chapter_first_available": "恍若天堂",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：恍若天堂。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Pelican Valley（樹木雕像；精確地圖點待確認）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "協助 Kirk 在 Pelican Valley 的沼澤區搜尋刻在樹上的雕像，藉此追查 Mr. Mangrove 的藏身處。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "sf-added-213",
@@ -2872,9 +3758,24 @@ window.GTA6_DATA={
       "order": 213,
       "status": "摘要已核對",
       "content_zh": "尋找散落在 Leonida 各處的老車殘骸，交給 Wyman 修復收藏；Ultimate Edition 專屬內容。",
-      "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-      "giver": "Wyman"
+      "giver": "Wyman",
+      "chapter_first_available": "失樂園",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "首次可開始章節：失樂園。此項為該委託人的起始任務或獨立任務；更精確的前置條件尚待逐關攻略核對。",
+      "trigger_condition": "Ultimate Edition 專屬；依 Wyman 的收藏需求尋找 Leonida 各處老車殘骸。",
+      "location_hint": "Leonida 各處的老車殘骸（逐車位置待補）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "Ultimate Edition 專屬",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "尋找散落在 Leonida 各處的老車殘骸，交給 Wyman 修復收藏；Ultimate Edition 專屬內容。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "sf-added-214",
@@ -2887,9 +3788,24 @@ window.GTA6_DATA={
       "order": 214,
       "status": "摘要已核對",
       "content_zh": "依 Yasmani 的線索，在 Rockridge 一帶尋找並偷走指定的黃金項鍊。",
-      "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-      "giver": "Yasmani"
+      "giver": "Yasmani",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "Rockridge 的商店（店家待確認）",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Yasmani 的線索，在 Rockridge 一帶尋找並偷走指定的黃金項鍊。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "sf-added-216",
@@ -2902,9 +3818,24 @@ window.GTA6_DATA={
       "order": 216,
       "status": "摘要已核對",
       "content_zh": "Papa Audacity 需要額外人手完成特技企劃，這次要求 Jason 與 Lucia 一同協助。",
-      "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-      "giver": "Papa Audacity"
+      "giver": "Papa Audacity",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "Papa Audacity 需要額外人手完成特技企劃，這次要求 Jason 與 Lucia 一同協助。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "sf-added-217",
@@ -2917,9 +3848,24 @@ window.GTA6_DATA={
       "order": 217,
       "status": "摘要已核對",
       "content_zh": "清除 Kitty Litter 實驗室行動完成後，前往 Tyrone 的住處領取答謝禮物。",
-      "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-      "giver": "Tyrone"
+      "giver": "Tyrone",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "清除 Kitty Litter 實驗室行動完成後，前往 Tyrone 的住處領取答謝禮物。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "sf-added-218",
@@ -2932,9 +3878,24 @@ window.GTA6_DATA={
       "order": 218,
       "status": "摘要已核對",
       "content_zh": "依 Tyrone 提供的線索，在 Little Cuba 搜尋酸液、在 Ocala Court Apartments 搜尋搖頭丸等毒品藏匿處。",
-      "verification": "任務名稱與摘要已對照 PowerPyx／GTABase；逐步流程待補",
+      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-      "giver": "Tyrone"
+      "giver": "Tyrone",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "先完成同一委託人的前一項委託；後續任務可能需經過一段遊戲時間，等待電話／訊息再出現。精確前置條件待逐關核對。",
+      "trigger_condition": "完成前置委託後等待委託人聯絡，或依地圖／手機任務提示前往接取；精確觸發點待核實。",
+      "location_hint": "來源尚未提供可確認的精確地點；請以遊戲內任務標記為準。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "PowerPyx 未標示此任務為限時／永久錯過項目；仍建議依章節進度完成。",
+      "version_restriction": "無已核實的版本限制",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "依 Tyrone 提供的線索，在 Little Cuba 搜尋酸液、在 Ocala Court Apartments 搜尋搖頭丸等毒品藏匿處。"
+      ],
+      "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
     },
     {
       "id": "optional-221",
