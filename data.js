@@ -2481,7 +2481,7 @@ window.GTA6_DATA={
     {
       "id": "verified-sf-187",
       "name_en": "Dale Mamba",
-      "name_zh": "Dale Mamba",
+      "name_zh": "戴爾・曼巴",
       "chapter": "Tits, Ass, Drug Money",
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
@@ -2833,7 +2833,7 @@ window.GTA6_DATA={
     {
       "id": "verified-sf-209",
       "name_en": "Scarlet Sun",
-      "name_zh": "Scarlet Sun",
+      "name_zh": "猩紅之日",
       "chapter": "Vice City, Baby",
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
