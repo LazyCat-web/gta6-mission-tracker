@@ -2179,11 +2179,11 @@ window.GTA6_DATA={
       "type": "Strangers & Freaks",
       "order": 161,
       "status": "攻略已核對",
-      "notes": "PowerPyx confirmed side mission",
+      "notes": "別名：Advanced Skunk Apeonomics；來源對章節（Chapter 1/2）、角色（Lucia 或 Jason/Lucia）及獎勵金額存在差異，暫不覆寫既有流程資料。",
       "source_url": "https://gamemapa.com/en/gta-6/tools/strangers/help-kirk-find-mr-mangrove/",
       "chapter_zh": "恍若天堂",
       "content_zh": "夜間協助 Kirk 在 Cottonmouth Lake 一帶尋找 Mr. Mangrove，完成臭鼬猿調查系列。（夜間限定）",
-      "verification": "任務名稱、章節、角色、夜間限制、前置簡訊、Cottonmouth Lake 地標、流程及結局獎勵已由 GameMapa（引用 GTABase 資料）核對。",
+      "verification": "任務名稱與 Kirk 任務線已核對；All Things GTA 將其列作 Advanced Skunk Apeonomics，但章節、可操作角色與獎勵在不同來源間有差異，保留差異註記。",
       "giver": "Kirk",
       "display_alias_en": "Advanced Skunk Apeonomics",
       "chapter_first_available": "恍若天堂",
@@ -2204,7 +2204,7 @@ window.GTA6_DATA={
         "醒來後選擇結局：射擊 Mr. Mangrove 可獲得 $10,000；射擊 Kirk 或不射擊都不會得到這筆現金。所有選擇都會完成任務。"
       ],
       "detail_level": "完整步驟及分歧獎勵已依攻略整理；地點以 Cottonmouth Lake 地標描述，未提供座標數值。",
-      "secondary_source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      "secondary_source_url": "https://www.allthingsgta.com/missions/advanced-skunk-apeonomics/"
     },
     {
       "id": "verified-sf-161",
@@ -3022,18 +3022,18 @@ window.GTA6_DATA={
     },
     {
       "id": "verified-sf-187",
-      "name_en": "Dale Mamba",
-      "name_zh": "戴爾・曼巴",
+      "name_en": "¡Dale Mamba!",
+      "name_zh": "戴爾・曼巴！",
       "chapter": "Tits, Ass, Drug Money",
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 188,
       "status": "摘要已核對",
       "notes": "PowerPyx confirmed side mission",
-      "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+      "source_url": "https://www.allthingsgta.com/missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "前往 Leaf Links 的豪宅，取得 Randy 指定、需要鑰匙才能偷走的 Declasse Mamba GT。",
-      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "verification": "任務名稱標點、Randy 系列歸屬與 Mamba 車輛關聯已由 All Things GTA 與 GameMapa 交叉核對；完整流程仍待補。",
       "giver": "Randy",
       "chapter_first_available": "美色、慾望與毒品錢",
       "playable_character": "Jason/Lucia",
@@ -3049,7 +3049,8 @@ window.GTA6_DATA={
         "前往 Leaf Links 的豪宅，取得 Randy 指定、需要鑰匙才能偷走的 Declasse Mamba GT。"
       ],
       "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
-      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
+      "secondary_source_url": "https://gamemapa.com/en/gta-6/guides/gta-6-randys-wish-list-tracker/",
+      "display_alias_en": "Dale Mamba"
     },
     {
       "id": "verified-sf-188",
@@ -4116,6 +4117,41 @@ window.GTA6_DATA={
       "verification": "已由 All Things GTA 與 GameMapa 的 Strangers & Freaks 清單交叉核對為已確認支線任務。",
       "source_url": "https://www.allthingsgta.com/missions/",
       "secondary_source_url": "https://gamemapa.com/en/gta-6/guides/gta-6-strangers-and-freaks-tracker/"
+    },
+    {
+      "id": "巡查-234",
+      "name_en": "Spin On This",
+      "name_zh": "轉動這玩意",
+      "chapter": "Tits, Ass, Drug Money",
+      "chapter_zh": "美色、慾望與毒品錢",
+      "character": "Jason/Lucia",
+      "type": "Strangers & Freaks",
+      "order": 235,
+      "status": "攻略已核對",
+      "content_zh": "完成足夠的 Kitty Litter 實驗室破壞後，前往 Grayson 附近的汽車旅館，與 Tyrone 會合，摧毀主要合成毒品據點並逃離追捕。",
+      "verification": "任務名稱、Chapter 3、Tyrone 任務線、解鎖條件、Grayson 附近起點、Jason/Lucia 可操作與 $10,000 獎勵已由 GTA Town、GameMapa 及 All Things GTA 交叉核對。",
+      "source_url": "https://gtatown.com/zh-hant/track/missions/spin-on-this",
+      "secondary_source_url": "https://gamemapa.com/en/gta-6/tools/strangers/spin-on-this/",
+      "giver": "Tyrone",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "完成 Here, Kitty Kitty 後，摧毀足夠數量的 Kitty Litter 實驗室；完成任務線後會解鎖本任務。",
+      "trigger_condition": "收到 Tyrone 的最後行動通知後，前往 Grayson 附近的汽車旅館與 Tyrone 會合。",
+      "location_hint": "Grayson／Lummox County 附近的汽車旅館。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": false,
+      "missable_note": "目前來源未標示為永久錯過任務。",
+      "trophy_qualifies": true,
+      "walkthrough_steps_zh": [
+        "完成 Here, Kitty Kitty，依 Tyrone 或 Dook 提供的線索尋找並摧毀 Kitty Litter 實驗室。",
+        "摧毀足夠數量後，等待 Tyrone 的最後行動通知，前往 Grayson 附近的汽車旅館。",
+        "與 Tyrone 會合，在店員被分散注意力時搜尋隱藏實驗室。",
+        "在上層兩座儲槽安裝炸藥，離開現場並在管線附近與 Tyrone 會合。",
+        "完成追逐與脫身；任務獎勵為 $10,000，並計入隱藏獎盃／成就進度。"
+      ],
+      "detail_level": "完整流程、任務線前置、地標及獎勵已核對；未提供固定座標數值。",
+      "notes": "與 Take Out Kitty Litter 同屬 Tyrone 任務線；不可與其重複計算。",
+      "version_restriction": "無已核實的版本限制"
     }
   ],
   "chapters_zh": {
