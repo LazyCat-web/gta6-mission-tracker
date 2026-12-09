@@ -2179,7 +2179,7 @@ window.GTA6_DATA={
       "type": "Strangers & Freaks",
       "order": 161,
       "status": "攻略已核對",
-      "notes": "別名：Advanced Skunk Apeonomics；來源對章節（Chapter 1/2）、角色（Lucia 或 Jason/Lucia）及獎勵金額存在差異，暫不覆寫既有流程資料。",
+      "notes": "別名：Advanced Skunk Apeonomics；來源對章節（Chapter 1/2）、角色（Lucia 或 Jason/Lucia）及獎勵金額存在差異，暫不覆寫既有流程資料。 All Things GTA 將此任務列為 Advanced Skunk Apeonomics；章節、角色與獎勵在來源間有差異，未拆分為第二筆。",
       "source_url": "https://gamemapa.com/en/gta-6/tools/strangers/help-kirk-find-mr-mangrove/",
       "chapter_zh": "恍若天堂",
       "content_zh": "夜間協助 Kirk 在 Cottonmouth Lake 一帶尋找 Mr. Mangrove，完成臭鼬猿調查系列。（夜間限定）",
@@ -2204,7 +2204,10 @@ window.GTA6_DATA={
         "醒來後選擇結局：射擊 Mr. Mangrove 可獲得 $10,000；射擊 Kirk 或不射擊都不會得到這筆現金。所有選擇都會完成任務。"
       ],
       "detail_level": "完整步驟及分歧獎勵已依攻略整理；地點以 Cottonmouth Lake 地標描述，未提供座標數值。",
-      "secondary_source_url": "https://www.allthingsgta.com/missions/advanced-skunk-apeonomics/"
+      "secondary_source_url": "https://www.allthingsgta.com/missions/advanced-skunk-apeonomics/",
+      "aliases": [
+        "Advanced Skunk Apeonomics"
+      ]
     },
     {
       "id": "verified-sf-161",
@@ -4152,6 +4155,75 @@ window.GTA6_DATA={
       "detail_level": "完整流程、任務線前置、地標及獎勵已核對；未提供固定座標數值。",
       "notes": "與 Take Out Kitty Litter 同屬 Tyrone 任務線；不可與其重複計算。",
       "version_restriction": "無已核實的版本限制"
+    },
+    {
+      "id": "巡查-235",
+      "name_en": "By Invitation Only",
+      "name_zh": "僅限受邀者",
+      "chapter": "Tits, Ass, Drug Money",
+      "chapter_zh": "美色、慾望與毒品錢",
+      "character": "Jason/Lucia",
+      "type": "隱藏任務",
+      "order": 236,
+      "status": "攻略已核對",
+      "content_zh": "前往 Capri 的 Beacon Circle 涼亭，讓當地腐敗警察逮捕或在一至二星通緝時投降，從私人牢籠逃脫並取回裝備與 CPD Moreland 850。",
+      "verification": "任務名稱、Chapter 3、無地圖標記、觸發方式、Capri 起點、逃脫流程、特殊霰彈槍獎勵及可錯過風險已由 GTABase、GTACITY.GG、GTA VI Central 與 All Things GTA 交叉核對；不同來源對是否計入 100%／可錯過標註有差異，保留註記。",
+      "source_url": "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+      "secondary_source_url": "https://gtacity.gg/zh-hant/gta-6/missions/by-invitation-only",
+      "giver": "無（隱藏遭遇）",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "前往 Capri 中央 Beacon Circle 涼亭，讓 Capri 警察逮捕；或在一至二星通緝時向其投降。",
+      "trigger_condition": "沒有地圖標記或委託人；遭逮捕後會直接進入牢籠過場。",
+      "location_hint": "Capri 中央 Beacon Circle 涼亭，Bean Machine 附近。",
+      "time_restriction": "無已核實的特殊時段限制",
+      "missable": true,
+      "missable_note": "部分攻略標示可能錯過，且 CPD Moreland 850 必須在警車後車廂內自行拾取；來源對可錯過條件有差異。",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "前往 Capri 的 Beacon Circle 涼亭，與警察周旋直到被捕；或在一至二星通緝時投降。",
+        "在牢籠內等待警察把金色街頭藝人帶出，再撞破牢門並保持隱蔽。",
+        "擊倒車庫門附近的警察，取得牢籠鑰匙；到警車後車廂取回裝備並拿走 CPD Moreland 850。",
+        "處理腐敗警察；最後可選擇放過或擊殺投降的實習警員。",
+        "回到牢房，用鑰匙或射擊鎖頭釋放其他囚犯，再從汽車或碼頭船隻逃離。"
+      ],
+      "detail_level": "完整流程與獎勵已核對；沒有固定座標數值。",
+      "notes": "別名：Capri Cops。隱藏遭遇，不應與其他 Capri 任務重複計算。",
+      "aliases": [
+        "Capri Cops"
+      ]
+    },
+    {
+      "id": "巡查-236",
+      "name_en": "No Paws Clause",
+      "name_zh": "沒有爪子條款",
+      "chapter": "Tits, Ass, Drug Money",
+      "chapter_zh": "美色、慾望與毒品錢",
+      "character": "Jason/Lucia",
+      "type": "可錯過活動",
+      "order": 237,
+      "status": "攻略已核對",
+      "content_zh": "夜間在 Crosstown 的 Mirimar Drive 協助被警方包圍的獸迷 Chase 脫身，將他送回同伴藏身處後，在獨特衝鋒槍與現金之間做選擇。",
+      "verification": "任務名稱、Chapter 3、Crosstown 起點、夜間時段、Jason/Lucia 可操作、可錯過條件、流程與獎勵已由 GTA6 Pocket、GrandSix.gg 與 GTA6.house 交叉核對；部分來源對精確時間窗與獎勵名稱有差異，保留註記。",
+      "source_url": "https://grandsix.gg/missions/no-paws-clause/",
+      "secondary_source_url": "https://gta6.house/library/activities/no-paws-clause",
+      "giver": "Chase",
+      "chapter_first_available": "美色、慾望與毒品錢",
+      "playable_character": "Jason/Lucia",
+      "unlock_condition": "第 3 章起，夜間前往 Crosstown 的 Mirimar Drive，找到被警察包圍的 Chase。",
+      "trigger_condition": "約晚上 9 點至凌晨 4 點，對 Chase 選擇提供搭乘，接著依任務提示逃離警方並送他回去。",
+      "location_hint": "Crosstown、Mirimar Drive；終點為 Starfish Island 的獸迷藏身處。",
+      "time_restriction": "夜間限定；常見攻略標示約 21:00–04:00。",
+      "missable": true,
+      "missable_note": "GTA6 Pocket 與 GrandSix.gg 均標示可能錯過；若錯過夜間遭遇，需重新等待出現。",
+      "trophy_qualifies": false,
+      "walkthrough_steps_zh": [
+        "第 3 章夜間前往 Crosstown 的 Mirimar Drive，找到被警方包圍的橘色狐狸裝 Chase。",
+        "選擇提供搭乘，開車離開並在車庫等地甩掉警方。",
+        "依路線將 Chase 及其同伴送回 Starfish Island 的藏身處。",
+        "完成最後對話，在獨特 SMG 或現金獎勵之間選擇。"
+      ],
+      "detail_level": "任務流程、夜間限制、起點與獎勵已核對；精確出現機率與固定座標仍以遊戲內遭遇為準。"
     }
   ],
   "chapters_zh": {
