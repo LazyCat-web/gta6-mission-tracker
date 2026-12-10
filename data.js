@@ -2145,10 +2145,10 @@ window.GTA6_DATA={
       "order": 160,
       "status": "攻略已核對",
       "notes": "PowerPyx confirmed side mission",
-      "source_url": "https://gamemapa.com/en/gta-6/tools/strangers/search-for-the-skunk-ape/",
+      "source_url": "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
       "chapter_zh": "恍若天堂",
       "content_zh": "依 Kirk 張貼的傳單調查臭鼬猿傳聞；此任務需在夜間進行。（夜間限定）",
-      "verification": "任務名稱、章節、角色、夜間限制、解鎖方式、地標與五步流程已由 GameMapa（引用 GTABase 資料）核對；未提供座標數值。",
+      "verification": "任務名稱、章節、角色、夜間限制、解鎖方式、地標與五步流程已由 GameMapa（引用 GTABase 資料）核對；未提供座標數值。；GTABase 將此任務列作「Skunk Apeology 101 (Search Skunk Ape)」的同一任務，已整合別名，未重複新增。",
       "giver": "Kirk",
       "chapter_first_available": "恍若天堂",
       "playable_character": "Lucia/Jason",
@@ -2168,7 +2168,10 @@ window.GTA6_DATA={
         "巨型野豬會在接近卡車時衝出，Kirk 會將牠趕走；任務完成後收到 $1,000。"
       ],
       "detail_level": "完整步驟已依攻略整理；沒有可靠座標數值，僅提供地標與任務區。",
-      "secondary_source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      "secondary_source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+      "aliases": [
+        "Skunk Apeology 101"
+      ]
     },
     {
       "id": "verified-sf-160",
@@ -4224,6 +4227,51 @@ window.GTA6_DATA={
         "完成最後對話，在獨特 SMG 或現金獎勵之間選擇。"
       ],
       "detail_level": "任務流程、夜間限制、起點與獎勵已核對；精確出現機率與固定座標仍以遊戲內遭遇為準。"
+    },
+    {
+      "id": "optional-222",
+      "name_en": "Collect Felipe's Gift",
+      "name_zh": "取得 Felipe 的禮物",
+      "chapter": "Vice City, Baby",
+      "chapter_zh": "罪惡城，寶貝",
+      "character": "Jason/Lucia",
+      "type": "額外故事任務",
+      "order": 222,
+      "status": "已確認",
+      "content_zh": "在 Bad Driver! 中放過 Felipe 後，等待他聯絡並取得他留下的車輛；若在前置任務中殺死 Felipe，則改為取得現金且無法取得車輛。",
+      "verification": "任務名稱、前置分歧、觸發方式與獎勵已由 GTA Town（引用 PowerPyx）核對。",
+      "source_url": "https://gtatown.com/zh-hant/track/missions/collect-felipes-gift",
+      "giver": "Felipe"
+    },
+    {
+      "id": "optional-223",
+      "name_en": "Repair Jason's House",
+      "name_zh": "修繕 Jason 的房子",
+      "chapter": "Just Like Paradise",
+      "chapter_zh": "恍若天堂",
+      "character": "Jason",
+      "type": "額外故事任務",
+      "order": 223,
+      "status": "已確認",
+      "content_zh": "在自由探索開放後修繕 Jason 位於 Key Lento 的安全屋，包括階梯、屋頂、欄杆及臥室牆面／油漆；Lucia 回到監獄後此活動永久錯過。",
+      "verification": "修繕項目、地點、可錯過條件與四項修繕流程已由 GTABase 攻略核對。",
+      "source_url": "https://www.gtabase.com/gta-6/articles/how-to-repair-jasons-house-in-gta-6",
+      "giver": "Jason"
+    },
+    {
+      "id": "sf-224",
+      "name_en": "Project Rumba (Brainwashing)",
+      "name_zh": "Rumba 計畫（洗腦）",
+      "chapter": "Tits, Ass, Drug Money",
+      "chapter_zh": "美色、慾望與毒品錢",
+      "character": "Jason/Lucia",
+      "type": "Strangers & Freaks",
+      "order": 224,
+      "status": "已確認",
+      "content_zh": "完成 President Russo's Bunkers 後，在 Big Pine 掩體控制室按下新按鈕進入洗腦計畫；完成後可永久提升 Focus 上限並取得 Brainwash 刺青。",
+      "verification": "任務名稱、前置任務、起始位置、章節、可操作角色與獎勵已由 GTABase 任務頁核對。",
+      "source_url": "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing",
+      "giver": "Jose Bermudez"
     }
   ],
   "chapters_zh": {
