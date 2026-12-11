@@ -4272,6 +4272,32 @@ window.GTA6_DATA={
       "verification": "任務名稱、前置任務、起始位置、章節、可操作角色與獎勵已由 GTABase 任務頁核對。",
       "source_url": "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing",
       "giver": "Jose Bermudez"
+    },
+    {
+      "id": "verified-main-221",
+      "name_en": "Rafa's Kidnapping",
+      "name_zh": "Rafa 綁架案",
+      "chapter": "Vice City, Baby",
+      "chapter_zh": "罪惡城，寶貝",
+      "character": "Jason",
+      "type": "主線",
+      "order": 238,
+      "status": "攻略已核對",
+      "content_zh": "這是一個沒有地圖標記、以等待電話為主的主線過渡任務。完成 Adventures in Babysitting 後，先清除 Jason 尚未完成的主線（例如 Watch It、Fresh Evidence），之後等待 Abe Gonzalez 來電；通話結束後會標記 Child's Play。",
+      "verification": "任務名稱、Chapter 4 主線分類、Jason 限定、無地圖標記、完成前置後等待 Abe Gonzalez 來電及接續 Child's Play 已由 PowerPyx、GTAPlaza、GTA Corner 與 Heist Homie 交叉核對。",
+      "notes": "等待型主線任務；部分來源對可操作角色與任務編號描述略有差異，採用 PowerPyx／GTA Corner 的 Jason 主線資料。",
+      "source_url": "https://www.powerpyx.com/gta-6-rafas-kidnapping-walkthrough/",
+      "secondary_source_url": "https://gtaplaza.com/missions/rafas-kidnapping/",
+      "unlock_condition": "完成 Adventures in Babysitting，並完成 Jason 尚未完成的可用主線（尤其 Watch It、Fresh Evidence）。",
+      "trigger_condition": "沒有地圖標記；完成條件後等待 Abe Gonzalez 來電。通話結束後 Child's Play 會出現在地圖上。",
+      "location_hint": "任何地點／電話觸發；任務清單中可查看。",
+      "walkthrough_steps_zh": [
+        "完成 Chapter 4 的 Adventures in Babysitting。",
+        "以 Jason 完成其他尚未完成的主線，例如 Watch It 與 Fresh Evidence。",
+        "等待 Abe Gonzalez 打電話說明 Rafa 被綁架。",
+        "通話結束後開始 Child's Play，前往營救 Rafa。"
+      ],
+      "detail_level": "完整流程已依多個攻略來源整理；本任務本身沒有獨立戰鬥目標或金錢獎勵。"
     }
   ],
   "chapters_zh": {
