@@ -724,7 +724,7 @@ window.GTA6_DATA={
     },
     {
       "id": "main-052",
-      "name_en": "Ride or Die",
+      "name_en": "Ride Or Die",
       "name_zh": "生死與共",
       "chapter": "Tits, Ass, Drug Money",
       "character": "Jason",
@@ -1172,7 +1172,7 @@ window.GTA6_DATA={
     },
     {
       "id": "main-084",
-      "name_en": "Starting from Zero",
+      "name_en": "Starting From Zero",
       "name_zh": "從零開始",
       "chapter": "Vice City, Baby",
       "character": "Jason/Lucia",
@@ -1776,7 +1776,7 @@ window.GTA6_DATA={
     },
     {
       "id": "optional-26",
-      "name_en": "It's a Date!",
+      "name_en": "It's A Date!",
       "name_zh": "約會之夜",
       "chapter": "Vice City, Baby",
       "character": "Jason/Lucia",
