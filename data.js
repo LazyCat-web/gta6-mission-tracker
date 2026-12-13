@@ -832,7 +832,9 @@ window.GTA6_DATA={
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "已與公開任務清單比對名稱；來源未提供足以確認逐步流程的內容，暫不補寫推測攻略。",
       "verification": "任務名稱已與公開攻略索引交叉核對；完整流程、觸發條件及細節未有足夠資料，不標示為已完成核實。",
-      "source_url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      "source_url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+      "notes": "Rockstar Title Update 930.087.001（2026-12-08）已修正此任務的進度阻塞問題。",
+      "official_update_url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     },
     {
       "id": "main-060",
@@ -1056,7 +1058,9 @@ window.GTA6_DATA={
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "Lucia 協助 Kordell 的團隊。",
       "verification": "任務目標摘要已核對",
-      "source_url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      "source_url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+      "notes": "Rockstar Title Update 930.087.001（2026-12-08）已修正此任務的進度阻塞問題。",
+      "official_update_url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     },
     {
       "id": "main-076",
@@ -1140,7 +1144,9 @@ window.GTA6_DATA={
       "chapter_zh": "罪惡城，寶貝",
       "content_zh": "偷取餐飲卡車。",
       "verification": "任務目標摘要已核對",
-      "source_url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      "source_url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+      "notes": "Rockstar Title Update 930.087.001（2026-12-08）已修正此任務的進度阻塞問題。",
+      "official_update_url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
     },
     {
       "id": "main-082",
@@ -4298,6 +4304,54 @@ window.GTA6_DATA={
         "通話結束後開始 Child's Play，前往營救 Rafa。"
       ],
       "detail_level": "完整流程已依多個攻略來源整理；本任務本身沒有獨立戰鬥目標或金錢獎勵。"
+    },
+    {
+      "id": "main-added-222",
+      "name_en": "Pay Abe's Fee",
+      "name_zh": "支付 Abe 的費用",
+      "chapter": "Vice City, Baby",
+      "character": "Jason/Lucia",
+      "type": "主線",
+      "order": 222,
+      "status": "已確認",
+      "chapter_zh": "罪惡城，寶貝",
+      "content_zh": "完成 Party Hard 後，透過 BuckMe 向 Lucretia Law Group 支付 75,000 美元給 Abe Gonzalez；沒有地圖標記，付款是推進劇情的必要條件。",
+      "verification": "由 GTA6-Help、GTA Corner、GTA Town 等多個攻略來源交叉核對；Rockstar 官方未公布完整任務清單。",
+      "source_url": "https://gta6-help.com/en/gta-6/missions/pay-abes-fee/",
+      "secondary_source_url": "https://www.gtacorner.com/missions/pay-abes-fee/",
+      "notes": "同名任務在第 5 章另有第二次付款，為不同任務節點。"
+    },
+    {
+      "id": "main-added-223",
+      "name_en": "Pay Abe's Fee",
+      "name_zh": "再次支付 Abe 的費用",
+      "chapter": "Top of the World, Ma",
+      "character": "Jason/Lucia",
+      "type": "主線",
+      "order": 223,
+      "status": "已確認",
+      "chapter_zh": "媽，我登上世界之巔了",
+      "content_zh": "完成 Honest Abe 後，透過 BuckMe 向 Abe 的律師事務所支付 150,000 美元，之後才能接續 Protective Custody。",
+      "verification": "由 GTA6-Help、eXputer Wiki、GamerMinimap 等攻略來源交叉核對；與第 4 章同名但屬不同付款節點。",
+      "source_url": "https://gta.exputer.com/gta-6/missions/pay-abes-fee/",
+      "secondary_source_url": "https://gamerminimap.com/en/gta-6/guides/chapter-5/pay-abes-fee/",
+      "notes": "同名任務在第 4 章另有第一次付款，為不同任務節點。"
+    },
+    {
+      "id": "hidden-added-224",
+      "name_en": "The President's Bunker",
+      "name_zh": "總統的地堡",
+      "chapter": "Tits, Ass, Drug Money",
+      "character": "Jason/Lucia",
+      "type": "隱藏任務",
+      "order": 224,
+      "status": "已確認",
+      "chapter_zh": "美色、慾望與毒品錢",
+      "content_zh": "從 Downtown Vice City 的 Friends of Freedom 紀念碑與 Jose Bermudez 對話開始，前往 Little Cuba 公寓、Sharktooth Island 地堡及 North Mariana County 的 IAA 黑站，取得 Russo's 1922、Cold War 556 與 Hauners Ridgway。",
+      "verification": "由 All Things GTA、GTA6pedia、GTA6.house、Windows Central 等多個來源交叉核對；任務線與 Project Rumba（洗腦）相關但不等同於同一條任務。",
+      "source_url": "https://allthingsgta.com/missions/presidents-bunker/",
+      "secondary_source_url": "https://gta6pedia.net/missions/gta-6-presidents-bunker-walkthrough/",
+      "notes": "部分來源將其視為 President Russo's Bunkers 任務線；完成後可接續 Project Rumba（Brainwashing）相關內容。"
     }
   ],
   "chapters_zh": {
