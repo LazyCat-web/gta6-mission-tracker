@@ -4352,6 +4352,28 @@ window.GTA6_DATA={
       "source_url": "https://allthingsgta.com/missions/presidents-bunker/",
       "secondary_source_url": "https://gta6pedia.net/missions/gta-6-presidents-bunker-walkthrough/",
       "notes": "部分來源將其視為 President Russo's Bunkers 任務線；完成後可接續 Project Rumba（Brainwashing）相關內容。"
+    },
+    {
+      "id": "sf-added-237",
+      "name_en": "Randy's Wish List",
+      "name_zh": "Randy 的願望清單",
+      "chapter": "Tits, Ass, Drug Money",
+      "chapter_zh": "美色、慾望與毒品錢",
+      "character": "Jason/Lucia",
+      "type": "Strangers & Freaks",
+      "order": 237,
+      "status": "已確認",
+      "content_zh": "完成「複製鑰匙，打造 GS」並將 Zorrusso 交給 Randy 後解鎖。Randy 會交付一份高價車清單，要求 Jason 或 Lucia 逐一偷取並送回 Balsero 展示間；清單共 15 輛車，之後會銜接 Randy 的後續任務。",
+      "verification": "GTABase、GTA VI Tracker、GrandSix.gg 交叉核對；屬 Randy 的 Strangers & Freaks 任務線起始任務。",
+      "source_url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+      "secondary_source_url": "https://gta6playertracker.com/en/encyclopedia/side-missions/strangers-randy",
+      "giver": "Randy",
+      "unlock_condition": "完成「複製鑰匙，打造 GS」（Clonin' Keys, Makin' GS）並交付 Zorrusso 給 Randy。",
+      "trigger_condition": "前往 Randy 的展示間取得願望清單；之後可在地圖／Robberies 中追蹤 15 輛目標車輛。",
+      "playable_character": "Jason／Lucia",
+      "missable_note": "目前來源未標示為可錯過；可在自由探索期間完成。",
+      "location_hint": "Balsero 的 Randy 展示間；目標車輛分布於 Leonida 各處。",
+      "detail_level": "任務線與解鎖條件已核對；逐車位置可再補充。"
     }
   ],
   "chapters_zh": {
