@@ -1368,7 +1368,7 @@ window.GTA6_DATA={
     },
     {
       "id": "optional-07",
-      "name_en": "Pick Up a Gun",
+      "name_en": "Pick Up A Gun",
       "name_zh": "拿一把槍",
       "chapter": "依解鎖進度",
       "character": "",
@@ -1377,7 +1377,8 @@ window.GTA6_DATA={
       "chapter_zh": "依解鎖進度",
       "content_zh": "已與公開任務清單比對名稱；來源未提供足以確認逐步流程的內容，暫不補寫推測攻略。",
       "verification": "任務名稱已與公開攻略索引交叉核對；完整流程、觸發條件及細節未有足夠資料，不標示為已完成核實。",
-      "source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
+      "source_url": "https://www.gtabase.com/gta-6/strangers-missions/",
+      "notes": "英文標題大小寫依最新已確認清單標準化。"
     },
     {
       "id": "optional-08",
@@ -1446,7 +1447,7 @@ window.GTA6_DATA={
     },
     {
       "id": "optional-13",
-      "name_en": "That's Where the Money Is",
+      "name_en": "That's Where The Money Is…",
       "name_zh": "錢就藏在那裡",
       "chapter": "Tits, Ass, Drug Money",
       "character": "Yasmani",
@@ -1471,7 +1472,8 @@ window.GTA6_DATA={
         "依 Yasmani 提供的線索跟蹤保全車，找出可能藏有大量現金的銀行金庫。"
       ],
       "detail_level": "任務摘要已核對；逐步攻略／精確座標待補",
-      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/"
+      "secondary_source_url": "https://www.gtabase.com/gta-6/strangers-missions/",
+      "notes": "英文標題依最新已確認清單修正大小寫與標點。"
     },
     {
       "id": "activity-01",
@@ -2087,12 +2089,12 @@ window.GTA6_DATA={
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 158,
-      "status": "摘要已核對",
-      "notes": "PowerPyx confirmed side mission",
+      "status": "待確認",
+      "notes": "PowerPyx confirmed side mission; 待確認：來源狀態不一致，暫不升級為已確認。",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "恍若天堂",
       "content_zh": "依照 Kenton 的聯絡或提示，回到他的店面報到，接續沉船與紀念章相關委託。",
-      "verification": "章節／角色／特殊限制依 PowerPyx 核對；觸發點與完整步驟仍待逐關驗證",
+      "verification": "目前存在來源分歧：All Things GTA 於 2026-12-13 仍標示為 Reported；PowerPyx／GTABase 曾列入任務清單，暫保留但不視為完全確認。",
       "giver": "Kenton Rees",
       "chapter_first_available": "恍若天堂",
       "playable_character": "Jason/Lucia",
@@ -2475,7 +2477,7 @@ window.GTA6_DATA={
       "type": "Strangers & Freaks",
       "order": 170,
       "status": "摘要已核對",
-      "notes": "PowerPyx confirmed side mission",
+      "notes": "PowerPyx confirmed side mission; 名稱與目前較新清單的 Bret's Hunting Decks 可能為同一任務／別名；暫保留原條目，避免在來源未完全一致前刪除或合併。",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "失樂園",
       "content_zh": "替 Bret 完成 15 項狩獵合約，依指定目標獵取符合品質要求的動物；僅 Jason 可執行。",
@@ -2910,14 +2912,14 @@ window.GTA6_DATA={
     },
     {
       "id": "verified-sf-183",
-      "name_en": "Yasmani's Payday Loan Jobs",
+      "name_en": "Yasmani's Payday Loans Jobs",
       "name_zh": "Yasmani 的發薪日貸款工作",
       "chapter": "Tits, Ass, Drug Money",
       "character": "Jason/Lucia",
       "type": "Strangers & Freaks",
       "order": 184,
       "status": "摘要已核對",
-      "notes": "PowerPyx confirmed side mission",
+      "notes": "PowerPyx confirmed side mission; 英文名稱依 2026-12-13/14 已確認清單修正為複數 Loans。",
       "source_url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
       "chapter_zh": "美色、慾望與毒品錢",
       "content_zh": "依 Yasmani 提供的線索，前往 Southside 與 Rockridge 的兩間貸款店取走現金。",
