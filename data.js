@@ -4391,7 +4391,7 @@ window.GTA6_DATA={
       "verification": "VGC 於 2026-12-13 的攻略與 GTA6DATA 於 2026-12-11 的整理均記錄四座瞭望塔、三本紀錄及 Moreau 無線電；兩者均指出謎題仍未解。Rockstar 尚未公布官方解答。此項收錄的是可追蹤的探索線索，不宣稱已完成任務或已解謎。",
       "source_url": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
       "secondary_source_url": "https://gta6data.com/gta-6-gliding-man-mystery-all-four-firewatch-towers-route/"
-    },
+    }
   ],
   "chapters_zh": {
     "Prologue": "序章",
