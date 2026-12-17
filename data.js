@@ -4377,6 +4377,21 @@ window.GTA6_DATA={
       "location_hint": "Balsero 的 Randy 展示間；目標車輛分布於 Leonida 各處。",
       "detail_level": "任務線與解鎖條件已核對；逐車位置可再補充。"
     }
+    ,
+    {
+      "id": "activity-08",
+      "name_en": "Gliding Man Mystery",
+      "name_zh": "滑翔人之謎",
+      "chapter": "全章節",
+      "character": "Jason／Lucia",
+      "type": "開放世界活動",
+      "status": "線索已確認／謎題未解",
+      "chapter_zh": "全章節",
+      "content_zh": "探索 Mount Kalaga National Park 周邊的四座消防瞭望塔，閱讀 Switchback、Kalaga 與 Stone Hills 的巡守紀錄，並調查 Moreau Tower 的燒毀遺跡及夜間無線電。這是一條尚未解開的開放世界謎題線，目前沒有可靠確認的最終解答或獎勵。",
+      "verification": "VGC 於 2026-12-13 的攻略與 GTA6DATA 於 2026-12-11 的整理均記錄四座瞭望塔、三本紀錄及 Moreau 無線電；兩者均指出謎題仍未解。Rockstar 尚未公布官方解答。此項收錄的是可追蹤的探索線索，不宣稱已完成任務或已解謎。",
+      "source_url": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
+      "secondary_source_url": "https://gta6data.com/gta-6-gliding-man-mystery-all-four-firewatch-towers-route/"
+    },
   ],
   "chapters_zh": {
     "Prologue": "序章",
